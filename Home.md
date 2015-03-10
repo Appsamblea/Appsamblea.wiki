@@ -1,0 +1,1 @@
+¡Bienvenidos a Appsamblea! Poco a poco iremos rellenando la wiki con toda la información que podamos.
